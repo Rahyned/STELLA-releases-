@@ -1,6 +1,6 @@
 {
-  "version": "1.6.5",
-  "url": "https://raw.githubusercontent.com/Rahyned/STELLA-releases-/main/STELLA_Setup.exe",
-  "sha256": "afcae7d78d5f82fb957a1fd7bd996da05007e9988a12ba74d2719d8b966dff82",
-  "notas": "v1.6.5: Excel por odontólogo con fecha de cada trabajo ordenada, cancelados en gris que no suman y saldo destacado. Incluye todo lo de v1.6.4. Tu base de datos no se toca al actualizar."
+  "version": "1.6.6",
+  "url": "https://github.com/Rahyned/STELLA-releases-/releases/download/v1.6.6/STELLA_Setup.exe",
+  "sha256": "ae37df3fef7dff5aa0a5cab44842f536421990e2a1fc3e993d628a256ef8da88",
+  "notas": "v1.6.6: actualizaciones firmadas, dialogo de contraseñas en el primer arranque y correcciones de seguridad. Tu base de datos no se toca al actualizar."
 }
