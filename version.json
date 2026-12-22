@@ -1,6 +1,6 @@
 {
-  "version": "1.6.6",
-  "url": "https://github.com/Rahyned/STELLA-releases-/releases/download/v1.6.6/STELLA_Setup.exe",
-  "sha256": "ae37df3fef7dff5aa0a5cab44842f536421990e2a1fc3e993d628a256ef8da88",
-  "notas": "v1.6.6: actualizaciones firmadas, dialogo de contraseñas en el primer arranque y correcciones de seguridad. Tu base de datos no se toca al actualizar."
+  "version": "1.6.7",
+  "url": "https://github.com/Rahyned/STELLA-releases-/releases/download/v1.6.7/STELLA_Setup.exe",
+  "sha256": "7576931ca92bfa3e011beea54c9fa327f54901eb8b3af9c2c5b909777f458edc",
+  "notas": "v1.6.7: cierre de mes unificado en Informe Mensual, mail opcional para odontólogos, botones y diálogos corregidos, modo local 127.0.0.1 y mejoras de integridad y seguridad. Tu base de datos no se toca al actualizar."
 }

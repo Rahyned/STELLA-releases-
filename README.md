@@ -23,7 +23,7 @@ Python · PyQt5 · FastAPI · SQLModel · JWT · ReportLab.
 
 ## Instalación
 
-1. Descargá [STELLA_Setup.exe](https://github.com/Rahyned/STELLA-releases-/releases/download/v1.6.6/STELLA_Setup.exe).
+1. Descargá [STELLA_Setup.exe](https://github.com/Rahyned/STELLA-releases-/releases/download/v1.6.7/STELLA_Setup.exe).
 2. Ejecutalo y seguí el asistente (requiere permisos de administrador).
 3. Al terminar, STELLA se abre sola. Iniciá sesión con tu usuario.
 
